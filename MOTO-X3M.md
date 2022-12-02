@@ -1,0 +1,8 @@
+Welcome to the weavetimid wiki!
+Due to the high demand for MOTO X3M, we have decided to focus on that title. By aiding the game's protagonists in their pursuit of various Motorcycle-themed quests, players can show their devotion to the sport.
+
+The reception of the game was measured using a rating scale of one to three stars. All three trophies are up for grabs, but you can only take home one if you don't do well in each round. That would depend on how many points you have. To get three stars on a level, the usual time spent on the challenge needs to be reduced significantly. Time is also a critical component. Getting all three stars requires getting a perfect score on every stage of the game, which gets progressively harder as you progress.
+
+
+In this fantastic racing game, you can compete on one of twenty-five challenging courses.
+To ensure victory in the obstacle race, contestants must immediately enter their vehicles, don their hats, and speed away from the finish line.
